@@ -32,7 +32,7 @@ const ProductDetailsContent: React.FC = () => (
                 </div>
                 <div>
                     <h4 className="text-lg font-bold text-indigo-700">My Travel Schedule</h4>
-                    <p>This card is your finalized trip summary. It shows who is the designated <strong>Booker</strong> (responsible for making bookings) for each trip, who you're <strong>Traveling With</strong>, and the <strong>Trip Type</strong> (e.g., Departure/Arrival).</p>
+                    <p>This card is your finalized trip summary. It shows who is the designated <strong>Booker</strong> (responsible for making bookings) for each trip, who you're <strong>Traveling With</strong>, and the <strong>Trip From</strong> (e.g., Departure/Arrival).</p>
                 </div>
                 <div>
                     <h4 className="text-lg font-bold text-indigo-700">My Monthly Expense</h4>

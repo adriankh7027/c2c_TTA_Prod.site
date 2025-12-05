@@ -1,7 +1,14 @@
 import { User, Plan, Allocation, SystemSettings } from '../types';
 
 // UPDATED: Set to the correct local development API URL
-const BASE_URL = 'https://tta-api.runasp.net/api';
+
+//AZURE API Service
+const BASE_URL = 'https://c2c-tta-api-freetier-c4fyb6c8h7hpfke5.southindia-01.azurewebsites.net/api/users';
+
+//Monter ASP API Service
+//const BASE_URL = 'https://tta-api.runasp.net/api';
+
+//Local Setup/Local Testing
 //const BASE_URL = 'https://localhost:7116/api';
 
 
